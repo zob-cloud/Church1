@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sacred Heart Church</title>
+
+<style>
+:root {
+  --bg: #0f172a;
+    --text: #ffffff;
+      --card: #1e293b;
+      }
+
+      body.light {
+        --bg: #ffffff;
+          --text: #000000;
+            --card: #f1f5f9;
+            }
+
+            body {
+              margin: 0;
+                font-family: 'Segoe UI', sans-serif;
+                  background: var(--bg);
+                    color: var(--text);
+                      transition: 0.3s;
+                      }
+
+                      /* NAV */
+                      nav {
+                        display: flex;
+                          justify-content: space-between;
+                            padding: 15px 20px;
+                              background: var(--bg);
+                                border-bottom: 1px solid #444;
+                                }
+
+                                .menu {
+                                  display: none;
+                                    flex-direction: column;
+                                      position: absolute;
+                                        top: 60px;
+                                          width: 100%;
+                                            background: var(--bg);
+                                            }
+
+                                            .menu a {
+                                              padding: 15px;
+                                                text-decoration: none;
+                                                  color: var(--text);
+                                                  }
+
+                                                  .menu.active {
+                                                    display: flex;
+                                                    }
+
+                                                    .hamburger {
+                                                      cursor: pointer;
+                                                      }
+
+                                                      /* HERO IMAGE */
+                                                      .hero {
+                                                        height: 300px;
+                                                          background: #333; /* replace with your image */
+                                                            display: flex;
+                                                              justify-content: center;
+                                                                align-items: center;
+                                                                }
+
+                                                                /* SECTION */
+                                                                .section {
+                                                                  padding: 50px 20px;
+                                                                    text-align: center;
+                                                                    }
+
+                                                                    /* CARDS */
+                                                                    .cards {
+                                                                      display: flex;
+                                                                        flex-direction: column;
+                                                                          gap: 20px;
+                                                                          }
+
+                                                                          .card {
+                                                                            background: var(--card);
+                                                                              padding: 20px;
+                                                                                border-radius: 10px;
+                                                                                }
+
+                                                                                /* GALLERY */
+                                                                                .gallery {
+                                                                                  display: grid;
+                                                                                    grid-template-columns: 1fr 1fr;
+                                                                                      gap: 10px;
+                                                                                      }
+
+                                                                                      .gallery img {
+                                                                                        width: 100%;
+                                                                                          border-radius: 10px;
+                                                                                          }
+
+                                                                                          /* FOOTER */
+                                                                                          footer {
+                                                                                            padding: 20px;
+                                                                                              text-align: center;
+                                                                                              }
+
+                                                                                              /* DESKTOP */
+                                                                                              @media(min-width:768px){
+                                                                                                .menu {
+                                                                                                    display: flex !important;
+                                                                                                        flex-direction: row;
+                                                                                                            position: static;
+                                                                                                              }
+
+                                                                                                                .hamburger {
+                                                                                                                    display: none;
+                                                                                                                      }
+
+                                                                                                                        .cards {
+                                                                                                                            flex-direction: row;
+                                                                                                                                justify-content: center;
+                                                                                                                                  }
+
+                                                                                                                                    .card {
+                                                                                                                                        width: 30%;
+                                                                                                                                          }
+
+                                                                                                                                            .gallery {
+                                                                                                                                                grid-template-columns: repeat(4,1fr);
+                                                                                                                                                  }
+                                                                                                                                                  }
+                                                                                                                                                  </style>
+                                                                                                                                                  </head>
+
+                                                                                                                                                  <body>
+
+                                                                                                                                                  <nav>
+                                                                                                                                                    <div><b>Sacred Heart</b></div>
+
+                                                                                                                                                      <div>
+                                                                                                                                                          <button onclick="toggleTheme()">🌗</button>
+                                                                                                                                                              <span class="hamburger" onclick="toggleMenu()">☰</span>
+                                                                                                                                                                </div>
+
+                                                                                                                                                                  <div class="menu" id="menu">
+                                                                                                                                                                      <a href="index.html">Home</a>
+                                                                                                                                                                          <a href="mass.html">Mass</a>
+                                                                                                                                                                              <a href="kids.html">Kids</a>
+                                                                                                                                                                                  <a href="contact.html">Contact</a>
+                                                                                                                                                                                      <a href="prayer.html">Prayer</a>
+                                                                                                                                                                                        </div>
+                                                                                                                                                                                        </nav>
+
+                                                                                                                                                                                        <!-- HERO -->
+                                                                                                                                                                                        <div class="hero">
+                                                                                                                                                                                          <!-- PUT YOUR IMAGE HERE -->
+                                                                                                                                                                                            <h1>Welcome</h1>
+                                                                                                                                                                                            </div>
+
+                                                                                                                                                                                            <!-- ABOUT -->
+                                                                                                                                                                                            <div class="section">
+                                                                                                                                                                                              <h2>Welcome to Our Church</h2>
+                                                                                                                                                                                                <p>Faith • Love • Community</p>
+                                                                                                                                                                                                </div>
+
+                                                                                                                                                                                                <!-- CARDS -->
+                                                                                                                                                                                                <div class="section">
+                                                                                                                                                                                                  <div class="cards">
+                                                                                                                                                                                                      <div class="card">Mass Timings</div>
+                                                                                                                                                                                                          <div class="card">Kids Corner</div>
+                                                                                                                                                                                                              <div class="card">Prayer Requests</div>
+                                                                                                                                                                                                                </div>
+                                                                                                                                                                                                                </div>
+
+                                                                                                                                                                                                                <!-- GALLERY -->
+                                                                                                                                                                                                                <div class="section">
+                                                                                                                                                                                                                  <h2>Gallery 📸</h2>
+
+                                                                                                                                                                                                                    <div class="gallery">
+                                                                                                                                                                                                                        <img src="image1.jpg">
+                                                                                                                                                                                                                            <img src="image2.jpg">
+                                                                                                                                                                                                                                <img src="image3.jpg">
+                                                                                                                                                                                                                                    <img src="image4.jpg">
+                                                                                                                                                                                                                                      </div>
+                                                                                                                                                                                                                                      </div>
+
+                                                                                                                                                                                                                                      <footer>
+                                                                                                                                                                                                                                        © 2026 Sacred Heart Church
+                                                                                                                                                                                                                                        </footer>
+
+                                                                                                                                                                                                                                        <script>
+                                                                                                                                                                                                                                        function toggleMenu(){
+                                                                                                                                                                                                                                          document.getElementById("menu").classList.toggle("active");
+                                                                                                                                                                                                                                          }
+
+                                                                                                                                                                                                                                          function toggleTheme(){
+                                                                                                                                                                                                                                            document.body.classList.toggle("light");
+                                                                                                                                                                                                                                            }
+                                                                                                                                                                                                                                            </script>
+
+                                                                                                                                                                                                                                            </body>
+                                                                                                                                                                                                                                            </html>
